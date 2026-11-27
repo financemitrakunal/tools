@@ -1,0 +1,12 @@
+{
+  "title": "Recommended on Amazon",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "deals": [
+    {
+      "name": "REPLACE: product name",
+      "url": "https://www.amazon.in/dp/REPLACE_ASIN?tag=YOUR-TAG-21",
+      "image": "",
+      "note": "Replace this entry with a real product"
+    }
+  ]
+}
