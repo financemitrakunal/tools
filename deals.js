@@ -1,7 +1,7 @@
 // Amazon Associates sidebar: edit this file only to change products.
 // Keep rel="sponsored" links and the disclosure visible.
 window.AFF_DEALS = {
-  "title": "Finance books on Amazon",
+  "title": "Finance books (#Affiliate Links)",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
   "deals": [
     { "name": "Rich Dad Poor Dad", "url": "https://www.amazon.in/dp/1612681131?tag=financemitra-21", "image": "", "note": "Classic on money mindset and assets vs. liabilities" },
