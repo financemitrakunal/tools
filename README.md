@@ -1,4 +1,4 @@
-# WealthFinanceByKunal — Financial Calculators
+# FinanceMitraKunal — Financial Calculators
 
 Responsive static calculator portal for GitHub Pages.
 

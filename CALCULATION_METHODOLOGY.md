@@ -1,4 +1,4 @@
-# WealthFinanceByKunal — Formula Audit & Calculation Notes
+# FinanceMitraKunal — Formula Audit & Calculation Notes
 
 This release standardises the core calculators, corrects calculation conventions, adds formula explanations to each calculator page, and improves Indian rupee input formatting.
 

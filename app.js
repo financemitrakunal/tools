@@ -9,7 +9,7 @@
  original.forEach(node=>main.appendChild(node));
  document.body.appendChild(main);
  const top=document.createElement('header');top.id='wfTop';
- top.innerHTML='<div style="display:flex;align-items:center;gap:12px"><button id="wfMenu" aria-label="Open navigation" aria-expanded="false">☰</button><span class="crumb">WealthFinanceByKunal&nbsp; / &nbsp;'+title.replace(/[<>]/g,'')+'</span></div><span class="tag">India-focused calculators</span>';
+ top.innerHTML='<div style="display:flex;align-items:center;gap:12px"><button id="wfMenu" aria-label="Open navigation" aria-expanded="false">☰</button><span class="crumb">FinanceMitraKunal&nbsp; / &nbsp;'+title.replace(/[<>]/g,'')+'</span></div><span class="tag">India-focused calculators</span>';
  main.insertBefore(top,main.firstChild);
  const content=document.createElement('div');content.className='wf-content';
  while(top.nextSibling)content.appendChild(top.nextSibling);
@@ -41,7 +41,7 @@
 
 
  // Automatic local-only persistence: calculator inputs stay in this browser's IndexedDB.
- const DB_NAME='wealthFinanceByKunal';
+ const DB_NAME='FinanceMitraKunal';
  const DB_VERSION=1;
  const STORE_NAME='calculatorInputs';
  const pageKey=location.pathname.replace(/\/+$/,'').replace(/^\//,'')||'index.html';
